@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人自我介紹</title>
+    <!-- 引入 Google 字體 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+        }
+        .profile-img {
+            transition: transform 0.3s ease;
+        }
+        .profile-img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="glass-card max-w-md w-full p-8 text-center">
+        <!-- 大頭貼區域 -->
+        <div class="mb-6">
+            <div class="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-white shadow-lg profile-img">
+                <!-- 這裡可以更換成你的照片連結，目前使用佔位圖 -->
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="頭像" class="w-full h-full object-cover">
+            </div>
+        </div>
+
+        <!-- 基本資料 -->
+        <h1 class="text-3xl font-bold text-gray-800 mb-2">
+            <!-- 修改這裡：你的名字 -->
+            你的名字
+        </h1>
+        <p class="text-blue-600 font-medium mb-4">
+            <!-- 修改這裡：你的職稱或身份 -->
+            網頁開發初學者 / 夢想家
+        </p>
+
+        <!-- 簡介 -->
+        <div class="text-gray-600 leading-relaxed mb-8 text-left">
+            <p class="mb-2">👋 你好！我是[你的名字]。</p>
+            <p>這是我人生中第一個網頁。我目前正在學習如何與 AI 協作，並且對科技充滿好奇心。我喜歡探索新事物，並希望能透過這個空間分享我的成長點滴。</p>
+        </div>
+
+        <!-- 技能標籤 -->
+        <div class="flex flex-wrap justify-center gap-2 mb-8">
+            <span class="px-3 py-1 bg-white text-gray-700 text-sm rounded-full border border-gray-200 shadow-sm">學習中</span>
+            <span class="px-3 py-1 bg-white text-gray-700 text-sm rounded-full border border-gray-200 shadow-sm">冒險</span>
+            <span class="px-3 py-1 bg-white text-gray-700 text-sm rounded-full border border-gray-200 shadow-sm">攝影</span>
+            <span class="px-3 py-1 bg-white text-gray-700 text-sm rounded-full border border-gray-200 shadow-sm">閱讀</span>
+        </div>
+
+        <!-- 聯絡按鈕 -->
+        <div class="space-y-3">
+            <a href="mailto:your-email@example.com" class="block w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl transition duration-300">
+                發郵件給我
+            </a>
+            <div class="flex justify-center space-x-4 pt-4">
+                <!-- 社群連結 -->
+                <a href="#" class="text-gray-400 hover:text-blue-500 transition">Facebook</a>
+                <a href="#" class="text-gray-400 hover:text-pink-500 transition">Instagram</a>
+                <a href="#" class="text-gray-400 hover:text-gray-800 transition">GitHub</a>
+            </div>
+        </div>
+        
+        <p class="text-xs text-gray-400 mt-8">
+            © 2024 Created with ❤️ by Gemini
+        </p>
+    </div>
+
+</body>
+</html>
